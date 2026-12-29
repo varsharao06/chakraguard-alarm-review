@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/alarm.py
+!/review.py
+!/test_review.py
+!/recorded.json
