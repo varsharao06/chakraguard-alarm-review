@@ -6,3 +6,6 @@
 !/review.py
 !/test_review.py
 !/recorded.json
+!/PERSISTENCE.md
+!/persistence.py
+!/test_persistence.py
